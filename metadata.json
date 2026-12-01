@@ -1,0 +1,6 @@
+{
+  "name": "Ayushman Fitness Studio — Reusable Gym Website Template",
+  "description": "A customizable, agency-grade dark-aesthetic gym and fitness studio website template with centralized configuration, Google Places reviews integration, enquiry backend, and a config-fed membership plan assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

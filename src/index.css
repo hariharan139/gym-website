@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --gym-primary: #b7f34a;
+  --gym-primary-hover: #c8f96e;
+  --gym-primary-ink: #0c0d0e;
+  --gym-bg: #0c0d0e;
+  --gym-surface: #141618;
+  --gym-surface-elevated: #1b1e21;
+  --gym-text: #f5f6f7;
+  --gym-muted: #9da3ae;
+  --gym-border: rgba(255, 255, 255, 0.08);
+}
+
+html {
+  background-color: var(--gym-bg);
+  color: var(--gym-text);
+  font-family: var(--font-sans);
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: var(--gym-bg);
+  color: var(--gym-text);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Accent utilities bound to gymConfig.theme CSS variables */
+.bg-accent {
+  background-color: var(--gym-primary);
+  color: var(--gym-primary-ink);
+}
+
+.bg-accent:hover {
+  background-color: var(--gym-primary-hover);
+}
+
+.text-accent {
+  color: var(--gym-primary);
+}
+
+.border-accent {
+  border-color: var(--gym-primary);
+}
+
+.ring-accent {
+  --tw-ring-color: var(--gym-primary);
+}
+
+.bg-canvas {
+  background-color: var(--gym-bg);
+}
+
+.bg-surface {
+  background-color: var(--gym-surface);
+}
+
+.bg-surface-elevated {
+  background-color: var(--gym-surface-elevated);
+}
+
+.border-hairline {
+  border-color: var(--gym-border);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gym-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
